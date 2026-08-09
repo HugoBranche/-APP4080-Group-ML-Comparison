@@ -79,9 +79,9 @@ X_test_scaled = scaler.transform(X_test)
 #    on a stratified subset and note this as a resource trade-off in
 #    the report.
 # ---------------------------------------------------------------------
-# X_train_scaled, _, y_train, _ = train_test_split(
-#     X_train_scaled, y_train, train_size=30000, random_state=42, stratify=y_train
-# )
+X_train_scaled, _, y_train, _ = train_test_split(
+    X_train_scaled, y_train, train_size=30000, random_state=42, stratify=y_train
+)
 
 start = time.time()
 
